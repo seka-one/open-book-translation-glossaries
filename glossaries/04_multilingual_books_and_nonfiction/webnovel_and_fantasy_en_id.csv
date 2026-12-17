@@ -1,0 +1,27 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+cultivation,kultivasi,noun,en-id,Universal loanword in Indonesian xianxia/wuxia fandom; never literal 'budidaya tanaman'.
+realm / stage,ranah / tingkat,noun,en-id,"Use 'Ranah' for cultivation realms (e.g., Ranah Fondasi), 'Tingkat' for sub-stages."
+guild,Guild / Serikat,noun,en-id,Indonesian webnovel readers overwhelmingly prefer keeping 'Guild' over 'Serikat'.
+dungeon,Dungeon / Ruang Bawah Tanah,noun,en-id,Keep 'Dungeon' in LitRPG/hunter stories; 'Ruang Bawah Tanah' for classic medieval castles.
+awakening,Kebangkitan,noun,en-id,Standard Indonesian rendering for Hunter/system awakening.
+reincarnation,reinkarnasi,noun,en-id,Standard Indonesian; keep distinct from Transmigration (transmigrasi).
+regression,regresi,noun,en-id,Widely adopted by Indonesian manhwa/webnovel readers.
+villainess,villainess / tokoh antagonis wanita,noun,en-id,Keep 'Villainess' in RoFan tags/titles; use 'wanita jahat' or 'antagonis' naturally in dialogue.
+status window,Jendela Status,UI,en-id,Crisp standard LitRPG Indonesian rendering.
+mana,Mana,energy,en-id,Keep capitalized/consistent; avoid confusing with Indonesian question word 'mana' (where)!
+magic stone,Batu Sihir,item,en-id,Clean standard fantasy translation.
+crown prince,Putra Mahkota,title (male),en-id,Established Indonesian royal term.
+grand duke,Adipati Agung,title (male),en-id,Ideal RoFan rendering for Grand Duke (Duke = Adipati / Duke—lock one style per book).
+marquess,Marquis / Bangsawan Tinggi,title (male),en-id,"Most Indonesian RoFan editions keep European titles (Duke, Marquis, Count, Baron) for clarity."
+knight commander,Komandan Ksatria,title,en-id,Natural and dramatic Indonesian equivalent.
+saintess,Orang Suci / Saintess,title (female),en-id,Lock either 'Saintess' or 'Wanita Suci' consistently across chapters.
+demon lord,Raja Iblis,title,en-id,Universal Indonesian fantasy/isekai standard.
+hero (chosen),Pahlawan,title,en-id,Capitalize when used as a formal summoned title.
+inventory,Inventaris,UI,en-id,Standard LitRPG UI term.
+skill,Keterampilan / Skill,ability,en-id,Keep 'Skill' inside system boxes; 'kemampuan' or 'jurus' works smoothly in prose.
+sect,Sekte,organization,en-id,Standard wuxia/xianxia Indonesian translation.
+senior brother,Kakak Seperguruan,address (male),en-id,Idiomatic Indonesian silat/wuxia classic! Far better than literal 'saudara senior'.
+junior brother,Adik Seperguruan,address (male),en-id,Classic Indonesian wuxia equivalent matching Kakak Seperguruan.
+martial uncle,Paman Guru,address (male),en-id,Traditional Indonesian silat translation for 师叔/师伯.
+pronoun register (aku/saya),aku-kamu / saya-Anda / hamba-Yang Mulia,register,en-id,CRITICAL in Indonesian! Lock formal royal ('hamba/Yang Mulia') vs. casual ('aku/kau') per character pair.
+breakthrough,terobosan,noun,en-id,Standard cultivation advancement term ('melakukan terobosan').

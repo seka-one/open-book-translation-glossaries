@@ -1,0 +1,29 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+Sランク,S-Rank,rank,ja-en,"Top-tier adventurer or threat classification; keep hyphenation consistent (S-Rank, A-Rank)."
+特級,Special Grade,rank,ja-en,Anomalous tier beyond standard S/A grading; used in modern supernatural fiction.
+ギルドマスター,Guildmaster,title (neutral),ja-en,Head of a local guild branch; lock one spelling (Guildmaster vs. Guild Master).
+魔物 (まもの),Monster,creature,ja-en,Standard fantasy enemy; use Magical Beast for 魔獣 if both appear.
+魔獣 (まじゅう),Magical Beast,creature,ja-en,Mana-infused wild beast; keep distinct from Demon (魔族).
+魔族 (まぞく),Demonkin / Demons,race,ja-en,"Intelligent humanoid demon race, distinct from mindless monsters."
+獣人 (じゅうじん),Beastkin,race,ja-en,Humanoid race with animal traits; Beastfolk is an alternative.
+エルフ,Elf,race,ja-en,"Keep standard spelling; ハイエルフ = High Elf, ダークエルフ = Dark Elf."
+ドワーフ,Dwarf,race,ja-en,Standard fantasy blacksmithing race.
+亜人 (あじん),Demi-human,race,ja-en,Collective term for non-human humanoid races; keep hyphen consistent.
+スライム,Slime,monster,ja-en,Classic low-rank gelatinous monster (often overpowered protagonist in isekai).
+ゴブリン,Goblin,monster,ja-en,Low-rank humanoid monster; ホブゴブリン = Hobgoblin.
+オーク,Orc,monster,ja-en,Pig-faced or warrior monster depending on LN tradition.
+ワイバーン,Wyvern,monster,ja-en,Two-legged winged drake; keep distinct from true Dragon (ドラゴン / 竜).
+古龍 (こりゅう),Elder Dragon,monster,ja-en,Calamity-class ancient dragon; Ancient Dragon is an alternative.
+アンデッド,Undead,monster_type,ja-en,"Skeletons, zombies, wights, and liches."
+リッチ,Lich,monster,ja-en,High-ranking undead sorcerer; avoid phonetic mistranslation 'Rich'.
+ダンジョンマスター,Dungeon Master,title,ja-en,Core ruler or creator of a living labyrinth.
+階層主,Floor Boss,monster,ja-en,Guardian monster blocking access to the next labyrinth floor.
+スタンピード,Monster Stampede,event,ja-en,Mass overflow of dungeon monsters attacking nearby towns.
+従魔 (じゅうま),Familiar / Tamed Monster,role,ja-en,Contracted monster serving a tamer; lock Tamed Monster or Familiar consistently.
+精霊 (せいれい),Elemental Spirit,creature,ja-en,Nature or elemental spirit; shorten to Spirit in dialogue.
+ミスリル,Mithril,material,ja-en,Lightweight magic-conductive fantasy silver.
+オリハルコン,Orichalcum,material,ja-en,Legendary top-tier fantasy alloy; avoid 'Orihalcon' spelling drift.
+アダマンタイト,Adamantite,material,ja-en,Ultra-hard dark metal for top-tier armor and blades.
+ポーション,Potion,item,ja-en,Alchemical healing or mana draught; specify High Potion / Elixir consistently.
+エリクサー,Elixir,item,ja-en,Miracle panacea curing fatal wounds or lost limbs.
+結界 (けっかい),Barrier,magic,ja-en,Protective magical ward or dome; Ward works in shrine/onmyoji settings.

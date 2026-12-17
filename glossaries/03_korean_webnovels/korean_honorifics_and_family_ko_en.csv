@@ -1,0 +1,26 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+형 (형님),Hyung,address (male->male),ko-en,Older brother / close older male friend used by a male speaker; keep Hyung or localize to name by tone.
+오빠,Oppa,address (female->male),ko-en,Older brother / older boyfriend used by a female speaker; retain Oppa in modern K-romance or use name.
+누나,Noona,address (male->female),ko-en,Older sister / older female friend used by a male speaker.
+언니,Unnie,address (female->female),ko-en,Older sister / close older female friend used by a female speaker.
+동생,Younger Sibling,kinship (neutral),ko-en,Specify younger brother/sister from context; Korean rarely forces gender unless prefixed 남/여.
+막내,Maknae / Youngest,role (neutral),ko-en,"Youngest member of a family, idol group, or office team; retain Maknae in K-pop/showbiz novels."
+선배 (선배님),Sunbae / Senior,address (neutral),ko-en,Older schoolmate or workplace senior; avoid translating as 'elder' in modern stories.
+후배,Hoobae / Junior,address (neutral),ko-en,Junior student or colleague.
+〜씨 (-ssi),Mr. / Ms. (polite),honorific (neutral),ko-en,"Polite distance marker; [First Name]-ssi implies polite warmth, [Surname]-ssi implies distance."
+〜님 (-nim),(respectful suffix),honorific (high),ko-en,"Attached to titles (Team Leader-nim, Author-nim); usually absorbed into formal English tone rather than kept literally."
+아저씨,Mister / Uncle,address (male),ko-en,Middle-aged man; use 'Mister' for strangers or 'Ahjussi' in slice-of-life; never 'old man' unless hostile.
+아줌마 / 아주머니,Ma'am / Auntie,address (female),ko-en,"Middle-aged woman; 아주머니 is polite, 아줌마 can sound blunt depending on speaker."
+어머니 / 엄마,Mother / Mom,kinship (female),ko-en,"Keep formality split: 어머니 = Mother (formal), 엄마 = Mom (casual)."
+아버지 / 아빠,Father / Dad,kinship (male),ko-en,"Keep formality split: 아버지 = Father, 아빠 = Dad."
+할아버지,Grandfather / Grandpa,kinship (male),ko-en,Respectful term for grandfather or elderly man.
+할머니,Grandmother / Grandma,kinship (female),ko-en,Respectful term for grandmother or elderly woman.
+이모,Aunt (maternal),kinship (female),ko-en,Mother's sister; also polite address for older female restaurant staff.
+고모,Aunt (paternal),kinship (female),ko-en,Father's sister; keep family branch clear in chaebol/family dramas.
+삼촌,Uncle,kinship (male),ko-en,Unmarried paternal uncle or close adult male friend of the family.
+반말,Informal Speech,register,ko-en,Dropping honorifics ('dropping formalities' / 'speaking casually')—major intimacy or insult plot beat!
+존댓말,Polite Speech,register,ko-en,Formal/respectful speech register; switching back to 존댓말 signals emotional distance.
+수고하셨습니다,Great work today,phrase,ko-en,Standard workplace closing greeting; never translate literally as 'you suffered hard'.
+잘 먹겠습니다,Thank you for the meal,phrase,ko-en,"Spoken before eating; adapt casually to 'Looks delicious, thanks!' when appropriate."
+죄송합니다,I'm sorry,phrase,ko-en,Formal apology; reserve 'I deeply apologize' for dramatic/corporate scenes.
+화이팅,You've got this! / Fighting!,interjection,ko-en,Korean cheer of encouragement; localize to 'You can do it!' in general fiction or keep 'Fighting!' in K-pop.

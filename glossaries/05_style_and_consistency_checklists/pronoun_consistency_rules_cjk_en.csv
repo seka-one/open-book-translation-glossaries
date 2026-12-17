@@ -1,0 +1,25 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+ZH: 他 vs 她 (homophones ta),Lock character gender in glossary,pronoun_rule,cjk-en,Webnovel authors frequently typo 他/她 in fast serials; locking character gender prevents mid-chapter he/she flips.
+ZH: 它 (object/spirit beast),Lock 'it' vs gendered pronoun for sentient beasts,pronoun_rule,cjk-en,"Once a spirit beast speaks or takes humanoid form, decide 'it' vs 'he/she' and keep it uniform."
+ZH: 自己 (reflexive),Resolve antecedent explicitly (himself/herself/myself),pronoun_rule,cjk-en,Chinese reflexive 自己 shifts by clause subject; verify speaker before translating.
+ZH: 某人 (a certain person),Use 'someone' or character's teasing reference,pronoun_rule,cjk-en,Often ironic self-reference or teasing in romance; avoid stiff 'a certain individual'.
+ZH: 大家 (everyone),everyone / all of you / we all,pronoun_rule,cjk-en,Context determines whether the speaker includes themselves.
+ZH: 人家 (first/third person),I / someone like me / other people,pronoun_rule,cjk-en,"Huge MTL trap! In coquettish dialogue 人家 means 'I/me', NOT 'other people's family'."
+ZH: 本王 / 本宫 / 本座,I (with regal/commanding tone),pronoun_rule,cjk-en,"Avoid repeating clunky 'This Prince' 10 times a page; use 'I' after establishing voice, reserve title for dramatic emphasis."
+JA: Pro-drop omitted subject,Infer subject from scene continuity,pronoun_rule,cjk-en,Japanese drops subjects across 5+ sentences; never default blindly to 'he' when the POV character is female.
+JA: 彼女 (kanojo),she / her OR girlfriend,pronoun_rule,cjk-en,"Check context! '私の彼女' = my girlfriend, standalone '彼女' usually = she."
+JA: 彼 (kare),he / him OR boyfriend,pronoun_rule,cjk-en,Check romantic context so 'boyfriend' isn't flattened into generic 'he'.
+JA: 自分 (jibun),I / myself OR yourself,pronoun_rule,cjk-en,In Kansai dialect 自分 can mean 'you'! Check speaker dialect carefully.
+JA: あいつ / そいつ / こいつ,that guy / this jerk / they (casual/rough),pronoun_rule,cjk-en,Gender-neutral in Japanese; match target character's locked gender in English.
+JA: うち (uchi),I (regional/feminine) OR our home/group,pronoun_rule,cjk-en,Context distinguishes Kansai first-person 'I' from 'our family/company'.
+JA: 貴方 / あんた,"you (intimate, wife-to-husband, or blunt)",pronoun_rule,cjk-en,Reflect intimacy or sharpness via tone; 'dear' when used affectionately by a spouse.
+KO: 그 / 그녀 (geu / geunyeo),Lock gender across omitted-subject paragraphs,pronoun_rule,cjk-en,Korean rarely repeats 그/그녀; track who spoke last in multi-character dialogue.
+KO: 우리 (uri - our/my),my (not 'our') for family & home in English,pronoun_rule,cjk-en,"Classic Korean-to-English pitfall: '우리 엄마 / 우리 남편' = 'my mom / my husband', NOT 'our husband'!"
+KO: 자기 (jagi),honey / babe OR oneself,pronoun_rule,cjk-en,"In romance dialogue 자기(야) is a pet name ('babe/sweetheart'), not 'yourself'."
+KO: 당신 (dangsin),you (formal/confrontational OR spouse),pronoun_rule,cjk-en,"Extremely sensitive register: loving between spouses, sharply hostile between strangers."
+KO: 너희 / 여러분,you guys / everyone,pronoun_rule,cjk-en,Match speaker formality (casual squad vs. formal audience).
+CJK: Gender-neutral titles (前辈/선배/医生),Bind recurring side-character gender in CSV,pronoun_rule,cjk-en,"Doctors, guild receptionists, and seniors lack grammatical gender in CJK; record gender on first appearance."
+"CJK: Name-as-pronoun (e.g., 린은... / ミカは...)",Convert repetitive third-person self-naming naturally,pronoun_rule,cjk-en,Young characters referring to themselves by first name sound natural in JA/KO but awkward if overdone in English.
+CJK: Cross-chapter cast sheet,Export a 1-page Cast & Gender table before Ch. 2,workflow_rule,cjk-en,"List Name, Original Script, Gender, Pronouns, and Relationship to MC to eliminate 90% of drift."
+CJK: Group 'they' vs singular 'they',Clarify ambiguous plural vs singular subjects,pronoun_rule,cjk-en,CJK nouns lack mandatory plural markers; verify count from scene action.
+CJK: Inner monologue vs dialogue shift,Keep 1st/3rd person POV consistent across chapters,pronoun_rule,cjk-en,Some LLMs drift from 3rd-person limited into 1st-person mid-chapter; explicitly state POV in style instructions.

@@ -1,0 +1,27 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+smirk,sourire en coin,noun (m.),en-fr,Idiomatic literary French; avoid repetitive literal 'sourire suffisant'.
+blush,rougir,verb,en-fr,Natural rendering; 'le rouge lui monta aux joues' for heightened literary romance.
+glare,lancer un regard noir,verb_phrase,en-fr,Far more idiomatic than flat 'regarder fixement avec colère'.
+sigh,soupirer,verb,en-fr,Vary with 'lâcher un soupir' when pacing emotional dialogue.
+heartbeat,battement de cœur,noun (m.),en-fr,Also 'pouls' in tense suspense scenes.
+goosebumps,chair de poule,noun (f.),en-fr,Fixed idiom: 'avoir la chair de poule'.
+soulmate,âme sœur,noun (f.),en-fr,Classic romance staple; lock spelling with œ ligature.
+slow burn,romance à feu doux,trope (f.),en-fr,"Keep 'slow burn' in marketing blurbs, use 'attirance progressive / à feu doux' in prose."
+enemies to lovers,d'ennemis à amants,trope,en-fr,Standard French book community rendering for blurbs and tropes.
+fake dating,fausse relation,trope (f.),en-fr,Natural French romance rendering; avoid clunky literal 'faux rendez-vous'.
+grumpy x sunshine,grincheux et rayon de soleil,trope,en-fr,For prose descriptions; keep natural characterizations rather than hashtag phrasing.
+actually,en fait / à vrai dire,false_friend,en-fr,Classic false friend! NEVER translate as 'actuellement' (which means 'currently').
+sensible,raisonnable / sensé,false_friend,en-fr,False friend! NEVER translate as 'sensible' (which means 'sensitive' in French).
+eventually,finalement / finir par,false_friend,en-fr,False friend! NEVER translate as 'éventuellement' (which means 'possibly').
+sympathetic,compatissant / bienveillant,false_friend,en-fr,"False friend! 'sympathique' means 'likeable/nice', not 'empathetic'."
+deception,tromperie / supercherie,false_friend,en-fr,False friend! 'déception' means 'disappointment' in French.
+library,bibliothèque,false_friend (f.),en-fr,"False friend! 'librairie' means 'bookshop', not 'library'."
+mansion,manoir / demeure,noun (m./f.),en-fr,"Choose 'manoir' for gothic/historical fiction, 'villa' or 'résidence' for modern luxury."
+ballroom,salle de bal,noun (f.),en-fr,Historical romance staple.
+whisper,murmurer / chuchoter,verb,en-fr,"Use 'murmurer' for soft intimate speech, 'chuchoter' for secretive whispering."
+shiver,frissonner,verb,en-fr,Works for both cold and emotional tension ('un frisson lui parcourut l'échine').
+clench one's jaw,serrer la mâchoire,verb_phrase,en-fr,High-frequency romance beat; natural direct equivalent.
+let out a breath,expirer lentement,verb_phrase,en-fr,Avoid awkward literal 'laisser sortir un souffle'.
+tu / vous switch,tutoiement / vouvoiement,register,en-fr,CRITICAL in French romance! Lock which characters use 'vous' vs 'tu' and mark the exact intimacy shift.
+guillemets (« »),« ... »,punctuation,en-fr,"French literary dialogue uses guillemets with non-breaking spaces and em-dashes (—), not English quotes."
+epilogue,épilogue,noun (m.),en-fr,Standard book structure term.

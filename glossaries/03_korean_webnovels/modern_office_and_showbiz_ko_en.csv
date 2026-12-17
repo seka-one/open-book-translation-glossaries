@@ -1,0 +1,27 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+재벌,Chaebol,status,ko-en,Billionaire Korean conglomerate family; keep Chaebol or gloss as conglomerate heir on first use.
+회장님,Chairman,title (neutral),ko-en,Head of a corporate group (often the chaebol patriarch).
+대표님,CEO,title (neutral),ko-en,"Company founder, CEO, or agency president; avoid drifting between 'Representative' and 'CEO'."
+이사님,Director,title (neutral),ko-en,"Executive board director (상무 = Managing Director, 전무 = Executive Director)."
+본부장,Division Head,title (neutral),ko-en,Head of a major business division or department; also Head Director.
+팀장님,Team Leader,title (neutral),ko-en,Direct manager of an office team; Team Lead in casual tech offices.
+부장님,Department Manager,title (neutral),ko-en,Senior manager above 과장; shorten to Manager [Surname] in dialogue.
+과장님,Section Chief / Manager,title (neutral),ko-en,Mid-level corporate manager.
+대리님,Assistant Manager,title (neutral),ko-en,Junior-mid office rank above new hires (사원).
+신입사원,New Hire / Rookie,role (neutral),ko-en,Entry-level employee.
+비서실장,Chief Secretary,title (neutral),ko-en,Top personal aide to a CEO or Chairman; classic office romance confidant.
+회식,Company Dinner,event,ko-en,After-work team dinner and drinks; avoid awkward 'gathering meal'.
+야근,Overtime,work,ko-en,Working late into the night at the office.
+연예기획사,Entertainment Agency,organization,ko-en,Talent management label for idols and actors; shorten to Agency.
+연습생,Trainee,role (neutral),ko-en,Aspiring K-pop idol training under an agency before debut.
+데뷔조,Debut Lineup,group,ko-en,Selected trainees finalized to debut as a group.
+센터,Center,role (neutral),ko-en,Visual and performance focal point of an idol group.
+컴백,Comeback,event,ko-en,Release and promotion of a new album/single (not returning from retirement!).
+음방 (음악방송),Music Show,media,ko-en,Weekly televised K-pop performance program.
+팬싸 (팬사인회),Fansign Event,event,ko-en,In-person album signing event with fans.
+악플,Malicious Comments,media,ko-en,Online hate comments targeting celebrities; 'hate comments' in dialogue.
+열애설,Dating Scandal,media,ko-en,Tabloid rumor exposing a celebrity relationship.
+매니저,Manager,role (neutral),ko-en,Celebrity's road manager handling schedules and driving.
+PD (피디),Producer-Director (PD),title (neutral),ko-en,TV/variety show director-producer; PD is widely recognized in K-entertainment fiction.
+대본 리딩,Script Reading,event,ko-en,First table read with drama cast and director.
+오디션,Audition,event,ko-en,Casting tryout or idol survival show evaluation.

@@ -1,0 +1,29 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+로판,Romance Fantasy (RoFan),genre,ko-en,Korean European-inspired aristocratic romance fantasy subgenre.
+황제,Emperor,title (male),ko-en,"Ruler of an empire; 황후 = Empress (principal consort), 황비 = Imperial Consort."
+황태자,Crown Prince,title (male),ko-en,Heir to the empire; distinct from Prince (황자) who is not the designated heir.
+황녀,Imperial Princess,title (female),ko-en,Daughter of an emperor; shorten to Princess in direct speech.
+공작,Duke,title (male),ko-en,Highest peerage rank; 대공 = Grand Duke (often the icy Northern Grand Duke trope!).
+북부 대공,Grand Duke of the North,archetype (male),ko-en,Iconic Korean RoFan male lead guarding the frozen monster frontier.
+공녀,Lady / Duke's Daughter,title (female),ko-en,Unmarried daughter of a Duke; 'Lady [Name]' in direct address.
+공자,Young Lord,title (male),ko-en,Unmarried son of a Duke or high noble; distinct from 소공작 (Heir to the Duchy).
+후작,Marquess,title (male),ko-en,Peerage rank below Duke; keep consistent spelling (Marquess vs. Marquis).
+백작,Count,title (male),ko-en,Third noble rank; 백작부인 = Countess.
+자작,Viscount,title (male),ko-en,Fourth noble rank.
+남작,Baron,title (male),ko-en,Fifth noble rank; often the status of an underestimated protagonist's birth family.
+폐하,Your Majesty,address (neutral),ko-en,"Direct address to an Emperor, Empress, King, or Queen; His/Her Majesty in 3rd person."
+전하,Your Highness,address (neutral),ko-en,"Direct address to a Crown Prince, Prince, Princess, or Grand Duke."
+각하,Your Grace,address (neutral),ko-en,Direct address to a Duke or Archduke; Your Excellency for ministers/generals.
+영애,Young Lady,address (female),ko-en,Polite term for an aristocratic unmarried daughter; 'Lady [Surname]' in dialogue.
+아가씨,Milady / My Lady,address (female),ko-en,Used by maids and knights addressing their noble mistress; 'Miss' in modern settings.
+시녀,Lady-in-Waiting / Maid,role (female),ko-en,"Use Lady-in-Waiting for noble attendants to royalty, Maid for household staff."
+시녀장,Head Maid,title (female),ko-en,Chief female servant running the noble household staff.
+기사단장,Knight Commander,title (neutral),ko-en,Leader of an order of knights; Captain of the Knights is an alternative.
+소드마스터,Swordmaster,rank,ko-en,Pinnacle aura-wielding swordsman in Korean RoFan and fantasy.
+마탑주,Master of the Magic Tower,title (neutral),ko-en,Supreme archmage ruling the Magic Tower; Tower Master in short form.
+성국 / 신전,Holy Empire / The Temple,organization,ko-en,Religious power balancing the imperial throne; keep Temple vs. Church consistent.
+사교계,High Society,setting,ko-en,"Aristocratic social season, balls, and gossip network."
+계약 결혼,Contract Marriage,trope,ko-en,Political or mutually beneficial arranged marriage with a written time limit.
+파혼,Broken Engagement,event,ko-en,Formal dissolution of a noble betrothal.
+악녀,Villainess,archetype (female),ko-en,Female antagonist or misunderstood noblewoman protagonist.
+집착남,Obsessive Male Lead,trope (male),ko-en,"Possessive, fiercely devoted RoFan romantic lead."

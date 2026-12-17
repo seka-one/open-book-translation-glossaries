@@ -1,0 +1,31 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+练气期,Qi Condensation,realm,zh-en,First standard xianxia stage; also rendered Qi Refining; avoid literal 'practicing air'.
+炼气期,Qi Refining,realm,zh-en,Variant spelling of first cultivation realm; lock consistently if author distinguishes 炼 vs 练.
+筑基期,Foundation Establishment,realm,zh-en,Second major realm; keep capitalized and avoid literal 'building a base'.
+金丹期,Golden Core,realm,zh-en,Third major realm; sometimes Core Formation (结丹); avoid 'gold pill stage'.
+结丹期,Core Formation,realm,zh-en,Transitional or equivalent tier to Golden Core; keep distinct if both appear in the same novel.
+元婴期,Nascent Soul,realm,zh-en,Fourth major realm; classic MTL pitfall is 'Yuan baby' or 'origin infant'—always lock as Nascent Soul.
+化神期,Soul Formation,realm,zh-en,Fifth major realm; alternatively Deity Transformation; choose one per series.
+炼虚期,Void Refinement,realm,zh-en,Sixth major realm; also Void Amalgamation depending on cosmology.
+合体期,Body Integration,realm,zh-en,Seventh major realm; avoid awkward literal 'combining bodies'.
+大乘期,Mahayana,realm,zh-en,Eighth major realm before ascension; Great Vehicle is an alternative in Buddhist-leaning works.
+渡劫期,Tribulation Transcendence,realm,zh-en,Final mortal realm facing heavenly lightning; avoid 'crossing robbery'.
+飞升,Ascension,concept,zh-en,Ascending to the Immortal Realm after overcoming tribulation.
+天劫,Heavenly Tribulation,phenomenon,zh-en,Divine lightning or karmic trial triggered at major breakthroughs.
+雷劫,Lightning Tribulation,phenomenon,zh-en,Specific thunder-based tribulation; keep distinct from Heart Demon Tribulation.
+心魔,Heart Demon,phenomenon,zh-en,Inner obsession or mental flaw threatening Qi Deviation during cultivation.
+走火入魔,Qi Deviation,condition,zh-en,Standard xianxia/wuxia rendering; avoid literal 'catch fire and enter the devil'.
+境界,Cultivation Realm,concept,zh-en,General term for cultivation stage or tier; shorten to Realm after first mention.
+瓶颈,Bottleneck,concept,zh-en,Barrier preventing advancement to the next sub-stage or major realm.
+突破,Breakthrough,action,zh-en,Advancing to a higher cultivation realm or martial layer.
+圆满,Perfection,sub-stage,zh-en,"Peak/completion sub-stage within a realm (e.g., Foundation Establishment Perfection)."
+初期,Early Stage,sub-stage,zh-en,First sub-tier of a cultivation realm; pair consistently with Mid and Late Stage.
+中期,Mid Stage,sub-stage,zh-en,Second sub-tier of a cultivation realm.
+后期,Late Stage,sub-stage,zh-en,Third sub-tier of a cultivation realm prior to Peak/Perfection.
+灵根,Spiritual Root,attribute,zh-en,Innate elemental affinity required to absorb spiritual Qi.
+天灵根,Heavenly Spiritual Root,attribute,zh-en,Pure single-element top-grade spiritual root with rapid cultivation speed.
+丹田,Dantian,anatomy,zh-en,Keep loanword capitalized or italicized consistently; energy center below the navel.
+经脉,Meridians,anatomy,zh-en,Channels through which Qi or internal energy circulates in the body.
+灵气,Spiritual Qi,energy,zh-en,"Ambient cultivation energy; avoid drifting between mana, aura, and spirit air."
+真气,True Qi,energy,zh-en,Refined internal energy in wuxia or early-stage xianxia.
+神识,Divine Sense,ability,zh-en,Spiritual perception projected outward to scan surroundings or imprint jade slips.

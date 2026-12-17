@@ -1,0 +1,29 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+侍 (さむらい),Samurai,class,ja-en,Retainer warrior class; keep loanword unitalicized.
+武士 (ぶし),Warrior / Samurai,class,ja-en,Broader martial noble class; Warrior when emphasizing ethos over rank.
+浪人 (ろうにん),Ronin,status,ja-en,Masterless samurai; keep loanword.
+大名 (だいみょう),Daimyo,title (male),ja-en,Feudal provincial lord; Feudal Lord on first gloss if audience is unfamiliar.
+将軍 (しょうぐん),Shogun,title (male),ja-en,Supreme military ruler of the shogunate.
+幕府 (ばくふ),Shogunate,government,ja-en,Military government led by the Shogun; also Bakufu in academic works.
+藩 (はん),Domain,territory,ja-en,Feudal territory governed by a Daimyo; avoid 'clan' unless referring to the family.
+家老 (かろう),Chief Retainer,title (male),ja-en,Highest-ranking domain administrator under a Daimyo.
+家臣 (かしん),Retainer / Vassal,role,ja-en,Sworn samurai serving a lord.
+忍者 / 忍び,Shinobi,role,ja-en,Prefer Shinobi in serious historical fiction over pop-culture 'Ninja'.
+陰陽師,Onmyoji,role,ja-en,Imperial diviner and spirit exorcist of the Heian period; keep loanword.
+妖怪 (ようかい),Yokai,creature,ja-en,Supernatural Japanese spirits and monsters; retain Yokai rather than generic 'ghost'.
+式神 (しきがみ),Shikigami,creature,ja-en,Paper-bound or spirit familiar summoned by an Onmyoji.
+巫女 (みこ),Shrine Maiden,role (female),ja-en,Shinto shrine attendant; Miko is also acceptable if locked.
+神主 (かんぬし),Shinto Priest,role (male),ja-en,Chief caretaker and priest of a shrine.
+刀 (かたな),Katana,weapon,ja-en,Curved single-edged sword; lock distinct from 太刀 (Tachi) and 脇差 (Wakizashi).
+脇差 (わきざし),Wakizashi,weapon,ja-en,Short companion sword paired with a katana.
+薙刀 (なぎなた),Naginata,weapon,ja-en,Curved polearm historically wielded by warrior monks and noblewomen.
+道場 (どうじょう),Dojo,location,ja-en,Martial arts training hall.
+流派 (りゅうは),Sword School / Style,tradition,ja-en,Specific martial lineage or fighting school.
+奥義 (おうぎ),Secret Technique,technique,ja-en,Ultimate guarded move of a martial school; Hidden Art also works.
+切腹 (せっぷく),Seppuku,ritual,ja-en,Formal ritual suicide; always prefer Seppuku over colloquial 'hara-kiri'.
+殿 (との),My Lord,address (male),ja-en,Respectful feudal address to one's lord; -dono as suffix for peers/officials.
+姫 (ひめ),Princess,title (female),ja-en,Daughter of a Daimyo or noble house; Lady + name in some historical contexts.
+茶室 (ちゃしつ),Tea Room,location,ja-en,Traditional space for tea ceremony and discreet political talks.
+宿場町,Post Town,location,ja-en,Waystation town along historic highways like the Tokaido.
+奉行 (ぶぎょう),Magistrate,title (male),ja-en,"Shogunate commissioner or city judge (e.g., Machi-bugyo = Town Magistrate)."
+遊郭 (ゆうかく),Pleasure Quarter,location,ja-en,Licensed Edo-period entertainment district.

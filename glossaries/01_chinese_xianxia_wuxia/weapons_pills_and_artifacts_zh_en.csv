@@ -1,0 +1,31 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+法宝,Magic Treasure,artifact,zh-en,High-grade bonded cultivation treasure; Dharma Treasure in Buddhist-leaning works.
+灵器,Spirit Artifact,artifact,zh-en,Mid-tier enchanted weapon or tool below Magic Treasure.
+法器,Magic Artifact,artifact,zh-en,Entry-tier cultivator tool used in Qi Condensation and Foundation stages.
+本命法宝,Natal Magic Treasure,artifact,zh-en,Lifebound artifact refined with the cultivator's own essence; Lifebound Treasure also works.
+飞剑,Flying Sword,weapon,zh-en,Sword controlled via Divine Sense for combat or aerial travel.
+储物袋,Storage Pouch,item,zh-en,Low-tier spatial bag; keep distinct from Storage Ring (储物戒).
+储物戒,Storage Ring,item,zh-en,Higher-tier spatial ring accessed by Divine Sense; also Spatial Ring.
+灵石,Spirit Stone,currency,zh-en,Universal cultivation currency and Qi source; specify Low/Mid/High/Top-grade consistently.
+筑基丹,Foundation Establishment Pill,pill,zh-en,Crucial elixir aiding breakthrough into Foundation Establishment.
+聚气丹,Qi Gathering Pill,pill,zh-en,Common cultivation pill for Qi Condensation disciples.
+回春丹,Rejuvenation Pill,pill,zh-en,Healing elixir for rapid recovery from injuries.
+洗髓丹,Marrow Cleansing Pill,pill,zh-en,Body-purifying pill that expels impurities and strengthens aptitude.
+辟谷丹,Fasting Pill,pill,zh-en,Sustenance pill eliminating hunger for days during secluded cultivation.
+丹药,Medicinal Pill,item,zh-en,General term for alchemical pills or elixirs; shorten to Pill in dialogue.
+丹方,Pill Recipe,item,zh-en,Alchemical formula for refining a specific pill.
+丹炉,Pill Furnace,item,zh-en,Alchemical cauldron used to refine pills; Alchemy Cauldron is an alternative.
+炼丹师,Alchemist,profession,zh-en,Specialist who refines pills; Pill Master if distinct from Western alchemy.
+炼器师,Artifact Refiner,profession,zh-en,Craftsman who forges enchanted weapons and artifacts; avoid 'blacksmith' in xianxia.
+阵法,Array Formation,technique,zh-en,"Runic formation for defense, trapping, or gathering Qi; shorten to Formation."
+符箓,Talisman,item,zh-en,Paper or jade charm inscribed with spiritual ink to unleash one-time spells.
+玉简,Jade Slip,item,zh-en,Jade strip storing techniques or messages readable via Divine Sense.
+功法,Cultivation Technique,technique,zh-en,Core breathing/Qi-refining method; distinct from Martial Skill (武技/法术).
+神通,Divine Ability,technique,zh-en,High-level innate or supreme mystical art beyond ordinary spells.
+剑意,Sword Intent,concept,zh-en,Conceptual mastery of the sword; avoid literal 'sword meaning'.
+灵草,Spirit Herb,material,zh-en,Magical medicinal plant used in alchemy.
+妖丹,Beast Core,material,zh-en,Condensed energy core inside a demonic beast; Monster Core is an alternative.
+异火,Heavenly Flame,element,zh-en,Rare sentient or supernatural fire sought by alchemists; Strange/Exotic Flame also used.
+傀儡,Puppet,construct,zh-en,Spirit-stone-powered combat automaton refined by cultivators.
+传送阵,Teleportation Array,structure,zh-en,"Spatial formation linking distant cities, sects, or realms."
+秘境,Secret Realm,location,zh-en,Pocket dimension opened periodically for disciples to hunt treasures.

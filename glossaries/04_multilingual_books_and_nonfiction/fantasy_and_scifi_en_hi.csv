@@ -1,0 +1,26 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+realm,लोक / साम्राज्य,noun (m.),en-hi,"Use लोक for mystical dimensions/worlds, साम्राज्य for political kingdoms."
+mage / sorcerer,जादूगर / मायावी,noun (m.),en-hi,"Use मायावी or तंत्रज्ञ for dark/epic tone, जादूगर for accessible YA fantasy."
+enchantment,मायाजाल / मंत्रबद्धता,noun (m./f.),en-hi,Differentiate spell-craft on objects (मंत्रबद्ध) from illusions (मायाजाल).
+prophecy,भविष्यवाणी,noun (f.),en-hi,Standard epic fantasy rendering.
+guild,संघ (गिल्ड),noun (m.),en-hi,"Use संघ in classical epic fantasy, गिल्ड in LitRPG/webnovel Hindi."
+relic / artifact,प्राचीन अवशेष / दिव्य कलाकृति,noun (m./f.),en-hi,"Use दिव्य अस्त्र/कलाकृति for magical items, अवशेष for historical relics."
+mana,जादुई ऊर्जा (माना),noun (f.),en-hi,Transliterate माना in gaming/LitRPG fantasy so stats stay crisp.
+portal,द्वार (पोर्टल),noun (m.),en-hi,"Use मायावी द्वार in high fantasy, पोर्टल in sci-fi."
+necromancer,मृतक-तांत्रिक / नेक्रोमैंसर,noun (m.),en-hi,Rich Hindi equivalent conveying control over the dead without awkward literalism.
+dragon,ड्रैगन / अजगर-नाग,noun (m.),en-hi,Keep ड्रैगन for Western winged fire-breathers; avoid misleading 'अजगर' (python).
+elf,एल्फ़ (वन-देव),noun (m.),en-hi,Keep एल्फ़ transliterated in Western fantasy; never translate as 'परी' (fairy).
+dwarf,ड्वार्फ़ (बौना योद्धा),noun (m.),en-hi,Prefer ड्वार्फ़ for Tolkien-style subterranean smiths to preserve dignity.
+curse,श्राप,noun (m.),en-hi,Standard Hindi fantasy rendering.
+alchemy,रसविद्या (कीमियागिरी),noun (f.),en-hi,रसविद्या fits classical/high fantasy; कीमियागिरी fits Persian/Urdu-inflected settings.
+multiverse,बहुब्रह्मांड (मल्टीवर्स),noun (m.),en-hi,Clean Hindi sci-fi standard.
+starship,अंतरिक्ष यान (स्टारशिप),noun (m.),en-hi,Use तारयान or अंतरिक्ष महायान for grand space opera.
+warp drive,वॉर्प ड्राइव,noun (m.),en-hi,Keep sci-fi technical loanword; gloss 'अंतरिक्ष मोड़ने वाला इंजन' once if needed.
+artificial intelligence,कृत्रिम बुद्धिमत्ता (AI),noun (f.),en-hi,Standard Hindi sci-fi and tech rendering.
+cybernetic,साइबरनेटिक / यांत्रिक-जैविक,adjective,en-hi,Keep साइबरनेटिक in cyberpunk for crisp pacing.
+hologram,होलोग्राम (त्रिआयामी छवि),noun (m.),en-hi,Transliteration is universally preferred in modern Hindi sci-fi.
+wormhole,वर्महोल (अंतरिक्ष सुरंग),noun (m.),en-hi,Avoid literal 'कीड़े का छेद' MTL disaster!
+force field,ऊर्जा कवच (फ़ोर्स फ़ील्ड),noun (m.),en-hi,ऊर्जा कवच reads dramatically and naturally in combat.
+dystopia,दुःस्वप्न लोक / डिस्टोपिया,noun (m.),en-hi,Pair with Utopia (आदर्श लोक).
+android,एंड्रॉइड (मानव-सदृश यंत्र),noun (m.),en-hi,Keep एंड्रॉइड after initial explanation.
+telepathy,मनोसंवाद (टेलीपैथी),noun (m.),en-hi,Elegant Hindi rendering for mind-to-mind speech.

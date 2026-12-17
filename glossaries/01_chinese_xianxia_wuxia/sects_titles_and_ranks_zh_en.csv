@@ -1,0 +1,31 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+宗门,Sect,organization,zh-en,Primary cultivation institution; keep distinct from Clan (家族) and Dynasty (王朝).
+门派,Martial Sect,organization,zh-en,Common in wuxia; render as Sect or School depending on setting.
+掌门,Sect Master,title (neutral),zh-en,Head of a sect; avoid alternating with 'headmaster' or 'palm door'.
+宗主,Sect Leader,title (neutral),zh-en,Head of a major xianxia sect (宗); lock consistently alongside 掌门 if both exist.
+老祖,Grand Ancestor,title (neutral),zh-en,Supreme hidden powerhouse or founding patriarch/matriarch of a sect or clan.
+太上长老,Supreme Elder,title (neutral),zh-en,Highest retired elders who intervene only during sect crises.
+大长老,First Elder,title (neutral),zh-en,Highest-ranking active elder; Grand Elder is also acceptable if locked.
+长老,Elder,title (neutral),zh-en,"Senior sect official or master; capitalize before names (e.g., Elder Wang)."
+峰主,Peak Master,title (neutral),zh-en,Ruler of a specific mountain peak within a multi-peak sect.
+殿主,Hall Master,title (neutral),zh-en,"Leader of an administrative or martial hall (e.g., Pill Hall Master)."
+执法堂,Law Enforcement Hall,organization,zh-en,Internal disciplinary division of a sect; also Disciplinary Hall.
+真传弟子,True Disciple,rank (neutral),zh-en,Top-tier heir disciples taught directly by peak masters or the sect leader.
+亲传弟子,Personal Disciple,rank (neutral),zh-en,Direct apprentice personally accepted by a master; also Direct Disciple.
+核心弟子,Core Disciple,rank (neutral),zh-en,Elite tier above Inner Disciples.
+内门弟子,Inner Sect Disciple,rank (neutral),zh-en,Full sect member with access to core techniques and better resources.
+外门弟子,Outer Sect Disciple,rank (neutral),zh-en,Lower-tier disciple competing for promotion to the Inner Sect.
+杂役弟子,Handyman Disciple,rank (neutral),zh-en,Lowest tier handling chores; also Menial Disciple or Servant Disciple.
+散修,Rogue Cultivator,role (neutral),zh-en,Independent cultivator unaffiliated with any sect or clan; avoid 'loose repair'.
+魔修,Demonic Cultivator,role (neutral),zh-en,Cultivator practicing forbidden or demonic arts; keep distinct from Devil (妖/魔 race).
+正道,Righteous Path,faction,zh-en,Orthodox sects and alliances; opposite of Demonic Path (魔道).
+魔道,Demonic Path,faction,zh-en,Unorthodox or ruthless factions; avoid reducing to 'evil road'.
+江湖,Jianghu,setting,zh-en,Keep loanword in wuxia or render as Martial World; avoid literal 'rivers and lakes'.
+武林盟主,Martial Alliance Leader,title (neutral),zh-en,Elected supreme leader of the orthodox wuxia martial world.
+护法,Dharma Protector,title (neutral),zh-en,High-ranking guardian of a sect or cult; Guardian works in less Buddhist settings.
+圣子,Holy Son,title (male),zh-en,Chosen male heir of a top holy land or sect; Saint Son is an alternative.
+圣女,Saintess,title (female),zh-en,Chosen female heir of a sect or holy land; avoid awkward 'holy girl'.
+少主,Young Master,title (male),zh-en,"Heir to a sect, clan, or faction; lock distinct from 少爷 in mixed historical/xianxia settings."
+道友,Fellow Daoist,address (neutral),zh-en,Polite peer-to-peer address among cultivators; classic xianxia staple.
+前辈,Senior,address (neutral),zh-en,Respectful term for a higher-realm or older cultivator; never confuse with 师兄.
+晚辈,Junior,address (neutral),zh-en,Humble self-reference or address toward a younger/lower-realm cultivator.

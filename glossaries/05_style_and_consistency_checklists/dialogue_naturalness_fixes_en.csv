@@ -1,0 +1,25 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+MTL: 'He couldn't help but smile',He couldn't help smiling / A smile tugged at his lips,style_fix,multi,One of the top repetitive LLM translation tics; vary phrasing across paragraphs.
+MTL: 'Hearing these words',At that / Hearing this / When she heard that,style_fix,multi,Classic Chinese 闻言 literalism; replace with natural beats or action tags.
+MTL: 'A cold snort',He scoffed / She let out a cold laugh,style_fix,multi,"Chinese 冷哼一声 over-literalized; use 'scoffed', 'huffed', or 'sneered'."
+MTL: 'His eyes flashed with a trace of...',A flicker of ... crossed his eyes,style_fix,multi,Eliminate repetitive 'flashed with a trace of coldness/surprise' clichés.
+MTL: 'What a joke!',Are you kidding me? / Don't make me laugh.,style_fix,multi,Adapt Chinese 开什么玩笑 / Japanese 冗談じゃない to the speaker's age and setting.
+MTL: 'You dare?!',How dare you! / You've got nerve!,style_fix,multi,Keep 'You dare?!' only for archaic xianxia villains; modernize in contemporary settings.
+"MTL: 'Good, good, good!'",Fine. Have it your way. / Very well!,style_fix,multi,"Chinese 好，好，好！ expresses sarcastic fury, not literal praise."
+MTL: 'Don't blame me for being impolite',Don't say I didn't warn you,style_fix,multi,"Chinese 别怪我不客气 is a threat to attack, not etiquette talk."
+MTL: 'Looking for death!',You've got a death wish!,style_fix,multi,Classic xianxia 找死; 'You're asking to die' sounds much cleaner in English.
+MTL: 'Let's not talk about this',Never mind that / Let's drop it,style_fix,multi,Natural conversational transition.
+MTL: 'Is that so?' (overused),Really? / Oh yeah? / Fair enough.,style_fix,multi,Japanese そうですか / なるほど gets flattened into 'Is that so?' 50 times per volume—vary by tone.
+MTL: 'It can't be helped',Nothing we can do about it / So be it,style_fix,multi,Japanese しょうがない / 仕方ない needs natural English idiom rather than textbook gloss.
+MTL: 'Wait a minute!' (combat/panic),Hold on! / Wait—stop!,style_fix,multi,Keep urgent dialogue punchy and short.
+MTL: 'I'm sorry to bother you' (casual),"Hey, got a second? / Mind if I interrupt?",style_fix,multi,Japanese/Korean politeness formulas sound robotic when translated word-for-word between friends.
+MTL: 'His face darkened',His expression turned grim / A shadow crossed his face,style_fix,multi,Avoid awkward literal 'his face turned black' (脸色一黑).
+MTL: 'Sweat dripped down his forehead',Cold sweat broke out on his brow,style_fix,multi,Tighten overwrought physical reaction templates.
+MTL: 'A bitter smile',"A wry smile / A faint, rueful smile",style_fix,multi,"Chinese 苦笑 appears constantly; rotate wry, rueful, and dry smiles."
+"MTL: 'Really, truly...'",Honestly... / I swear...,style_fix,multi,Avoid stacked literal intensifiers from 真是的 / 정말로.
+MTL: 'Do not know whether to laugh or cry',Didn't know whether to laugh or cry / Torn between amusement and exasperation,style_fix,multi,Idiom 哭笑不得; shorten so dialogue stays brisk.
+MTL: 'Take a deep breath and calmly say',Took a breath and said evenly,style_fix,multi,Trim redundant adverbs in dialogue tags.
+MTL: 'Because... so...' (double conjunction),"Use either 'Because...' OR '...so...', never both",grammar_fix,multi,"Chinese 因为...所以... causes ungrammatical 'Because it rained, so we stayed' in raw MTL."
+MTL: 'Although... but...' (double conjunction),"Use either 'Although...' OR '...but...', never both",grammar_fix,multi,Chinese 虽然...但是... causes broken English syntax when left literal.
+MTL: 'He said with a smile on his face',He said with a smile / He smiled and said,style_fix,multi,Remove redundant 'on his face' filler.
+MTL: 'No contractions in casual dialogue',"Use contractions (don't, I'm, won't) for natural speech",style_fix,multi,"Reserve uncontracted speech strictly for nobles, robots, or archaic elders."

@@ -1,0 +1,29 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+〜さん (-san),-san,honorific (neutral),ja-en,Keep -san in Japanese-set light novels; drop or replace with Mr./Ms. in Western fantasy settings.
+〜くん (-kun),-kun,honorific (male/junior),ja-en,Used for boys or junior colleagues; keep consistent per speaker relationship.
+〜ちゃん (-chan),-chan,honorific (affectionate),ja-en,"Endearing diminutive for girls, children, or close friends; avoid translating as 'little'."
+〜様 (-sama),-sama / Lord / Lady,honorific (high),ja-en,Keep -sama in Japanese settings; render as Lord/Lady in European-style fantasy.
+先輩 (せんぱい),Senpai,title (neutral),ja-en,Senior student or mentor; retain Senpai in school LN—avoid stiff 'upperclassman' in direct speech.
+後輩 (こうはい),Kouhai / junior,title (neutral),ja-en,Junior student or colleague; 'my junior' often reads more naturally in English narration.
+先生 (せんせい),Sensei,title (neutral),ja-en,"Teacher, doctor, or master author; retain Sensei in Japanese settings or use Professor/Doctor by context."
+お兄ちゃん,Onii-chan / Big Brother,address (male),ja-en,Affectionate younger-sibling term; lock either Onii-chan or first name/Big Brother across the volume.
+お兄様,Brother / Onii-sama,address (male),ja-en,Formal noble or refined speech; 'Dear Brother' works well in villainess/aristocrat stories.
+お姉ちゃん,Onee-chan / Big Sister,address (female),ja-en,Affectionate address to an older sister or friendly older girl.
+お姉様,Sister / Onee-sama,address (female),ja-en,Reverent address in girls' academies or noble houses.
+お嬢様,Milady / Young Lady,address (female),ja-en,Used by butlers and maids toward a noble heiress; avoid literal 'miss daughter'.
+旦那様,Master,address (male),ja-en,Used by servants for the lord of the house or by a traditional wife for her husband.
+奥様,Madam / My Lady,address (female),ja-en,Mistress of a noble or wealthy household.
+貴様 (きさま),You bastard,pronoun (hostile),ja-en,Deeply hostile second-person pronoun in modern LN despite historical politeness; never translate politely.
+お前 (おまえ),You,pronoun (casual/rough),ja-en,Rough or intimate 'you'; convey tone through English diction rather than awkward footnotes.
+俺 (おれ),I (masculine casual),pronoun (male),ja-en,Assertive masculine first-person pronoun; lock protagonist's speech register to casual/direct.
+僕 (ぼく),I (soft/polite),pronoun (male/neutral),ja-en,"Softer, boyish, or polite self-reference; reflects milder personality than Ore."
+私 / わたくし,I (formal/refined),pronoun (refined),ja-en,"Elevated first-person pronoun used by nobles, ojou-sama, or butlers; reflect via polished diction."
+儂 (わし),I (elderly),pronoun (archaic),ja-en,Old-man or sage speech marker (sometimes used by ancient loli-sage tropes); reflect via archaic cadence.
+〜ですわ,(refined feminine ending),speech_style,ja-en,"Signature ojou-sama/noblewoman sentence ender; translate with graceful, poised phrasing rather than slang."
+〜ござる,(samurai speech ending),speech_style,ja-en,Archaic samurai or ninja cadence; convey via dignified phrasing without cartoonish overuse of 'forsooth'.
+〜にゃ / 〜なのじゃ,(character verbal tic),speech_style,ja-en,Beastkin or ancient-being sentence tic; use sparingly so dialogue stays readable in English.
+よろしくお願いします,Pleasure to work with you,phrase,ja-en,"Context-dependent! Translate as 'Nice to meet you', 'I'm counting on you', or 'Please take care of it'—never literal."
+お疲れ様です,Good work today,phrase,ja-en,"Workplace/club greeting; adapt naturally ('Thanks for your hard work', 'See you tomorrow')."
+いただきます,Thanks for the meal,phrase,ja-en,Pre-meal phrase; 'Let's eat' works in casual dialogue.
+ただいま,I'm home,phrase,ja-en,Standard return greeting; pair with 'Welcome back' for おかえり.
+なるほど,I see,interjection,ja-en,Natural acknowledgement; vary with 'That makes sense' or 'Fair enough' to avoid repetitive MTL.

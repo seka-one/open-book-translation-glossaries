@@ -1,0 +1,21 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+[VOCAB-CORE],High-frequency essential vocabulary,study_tag,multi,Tag words appearing 3+ times across chapters—highest ROI for flashcard export.
+[VOCAB-LIT],Literary or poetic expression,study_tag,multi,Recognize passively when reading; low priority for active speaking drills.
+[IDIOM],Non-literal idiom or fixed expression,study_tag,multi,Flag phrases whose meaning cannot be deduced from individual words.
+[FALSE-FRIEND],Deceptive cognate warning,study_tag,multi,"Mark tricky cognates (e.g., EN 'actually' vs. FR 'actuellement' / ES 'actualmente')."
+[GRAMMAR-PAT],Recurring sentence structure or connector,study_tag,multi,Great for intermediate (B1–B2) learners studying natural clause flow.
+[REGISTER-FORMAL],"Polite, aristocratic, or business register",study_tag,multi,Helps learners separate formal writing (vous/usted/존댓말) from casual speech.
+[REGISTER-CASUAL],Colloquial spoken phrasing or slang,study_tag,multi,"Useful for understanding dialogue, podcasts, and films."
+[CULTURE-NOTE],Cultural reference or historical context,study_tag,multi,"Marks holidays, food, proverbs, or social norms behind a line."
+[COLLOCATION],Natural verb-noun or adjective-noun pairing,study_tag,multi,"Learn chunks ('make a decision', 'serrer la mâchoire') instead of isolated words."
+[NUANCE-DIFF],Subtle meaning difference vs. literal gloss,study_tag,multi,Highlight where the natural literary translation diverges from dictionary definitions.
+[CONJUGATION],Irregular verb tense or mood spotlight,study_tag,multi,"Handy for French passé simple, Spanish subjunctive, or Amharic verb stems."
+[SHADOW-LINE],Short rhythmic sentence ideal for audio shadowing,study_tag,multi,Dialogue lines worth reading aloud to train pronunciation and cadence.
+[ANKI-READY],Complete i+1 sentence ready for SRS card,study_tag,multi,Sentence containing exactly one unknown word/structure—gold standard comprehensible input.
+[QUOTE-SAVE],Memorable passage or favorite quote,study_tag,multi,Bookmark inspiring literary lines in both original and translated text.
+[CHAPTER-RECAP],3-bullet chapter summary in target language,study_tag,multi,Active output exercise after finishing each bilingual chapter.
+[BILINGUAL-FIRST],"Read target language first, check translation only when stuck",study_method,multi,Prevents your eyes from passively skipping the foreign text.
+[PARALLEL-CHECK],"Read translated paragraph first for plot, then original",study_method,multi,Ideal for A2–B1 learners tackling novels slightly above their current level.
+[EXTENSIVE-FLOW],Skip rare words if plot stays clear (>90% rule),study_method,multi,Avoid dictionary burnout during long novels; only tag words that block comprehension.
+[INTENSIVE-PAGE],Deep-dive 2 pages per chapter for grammar & nuance,study_method,multi,Balances high-volume reading fun with deliberate accuracy gains.
+[PRONOUN-TRACK],Highlight omitted subjects in CJK bilingual texts,study_method,multi,Trains CJK learners to infer unspoken subjects automatically.

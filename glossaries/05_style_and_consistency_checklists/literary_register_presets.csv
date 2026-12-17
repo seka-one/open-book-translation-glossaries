@@ -1,0 +1,21 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+Preset: Fluent Natural Fiction,"Smooth idiomatic dialogue, contractions, varied pacing",register_preset,multi,"Best default for modern novels, romance, mysteries, and light novels."
+Preset: Archaic Xianxia / Historical,"Elevated diction, no modern slang, formal honorifics",register_preset,multi,"Avoid modernisms like 'okay', 'cool', or 'guys'; preserve poetic idioms and titles."
+Preset: Crisp LitRPG / System,Tight combat prose + clean bracketed [System] boxes,register_preset,multi,Separate punchy narrative voice from robotic monospace/bracketed skill & stat notifications.
+Preset: Aristocratic RoFan / Regency,"Poised dialogue, proper peerage titles, subtle subtext",register_preset,multi,"Use 'Your Grace / Milady', refined vocabulary, and measured etiquette."
+Preset: Young Adult / Slice-of-Life,"Warm, conversational, expressive teen dialogue",register_preset,multi,"Allow natural contractions, light humor, and brisk rhythm without dated slang."
+Preset: Noir / Thriller / Mystery,"Spare sentences, atmospheric verbs, sharp dialogue",register_preset,multi,"Cut wordy modifiers; prioritize tension, pacing, and clues."
+Preset: Academic / Non-Fiction,"Precise terminology, neutral voice, exact citations",register_preset,multi,Prioritize terminological fidelity over stylistic embellishment; never alter quoted data.
+Preset: Business & Self-Help,"Clear, punchy, reader-facing second person ('you')",register_preset,multi,Keep actionable takeaways crisp; localize metaphors when literal equivalents confuse readers.
+Preset: Philosophy & Classics,"Faithful conceptual distinctions, dignified cadence",register_preset,multi,"Lock core philosophical terms (e.g., virtue vs. duty, being vs. essence) across the entire volume."
+Preset: Children's & Middle Grade,"Accessible vocabulary, rhythmic read-aloud flow",register_preset,multi,Keep sentence length manageable and whimsical names playful.
+Rule: Honorific Retention Mode,Keep -san/-kun/Senpai/Hyung/Shizun,localization_mode,multi,Best for dedicated fandom readers who prefer cultural flavor intact.
+Rule: Full Localization Mode,Adapt honorifics into natural target-language equivalents,localization_mode,multi,"Best for mainstream trade readers, indie authors, and non-fandom audiences."
+Rule: Hybrid Balance Mode,"Keep iconic terms (Dao, Qi, Murim), localize everyday speech",localization_mode,multi,Sweet spot for cross-border genre fiction—immersive without footnote fatigue.
+Rule: Measurement Conversion,Keep original units OR convert consistently (li/meters/miles),formatting_rule,multi,Never mix miles in Ch. 1 and kilometers in Ch. 5; keep archaic 'li' or 'zhang' in xianxia.
+Rule: Currency Consistency,"Lock coin/currency names (taels, gold coins, won, yen)",formatting_rule,multi,Preserve setting-appropriate currency rather than converting medieval silver into dollars.
+Rule: Character Voice Differentiation,Assign distinct diction per major character,style_rule,multi,"A blunt warrior, an aristocratic villainess, and a street kid should never sound identical."
+Rule: Onomatopoeia Handling,Convert sound effects into vivid action verbs,style_rule,multi,"Replace raw 'Bang! Boom! Swish!' spam with cinematic verbs ('thundered', 'clattered', 'whistled')."
+Rule: Footnote Restraint,Integrate brief context smoothly; reserve footnotes for true puns,style_rule,multi,Excessive translator notes break reading flow in full-length EPUBs.
+Rule: Poetry & Couplets,Preserve imagery and rhythm over forced rhyming,style_rule,multi,"In wuxia/classical novels, clean free-verse imagery beats clunky sing-song rhymes."
+Rule: Chapter Titles,"Keep concise, punchy, and consistent in Title Case",formatting_rule,multi,Ensure TOC titles match in-chapter headings exactly.

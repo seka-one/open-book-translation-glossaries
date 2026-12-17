@@ -1,0 +1,29 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+헌터,Hunter,role (neutral),ko-en,Capitalize as an official profession in Korean dungeon/gate fiction.
+각성자,Awakened,role (neutral),ko-en,Human who awakened supernatural abilities; 'an Awakened' or 'Awakener'—lock one form.
+재각성,Reawakening,event,ko-en,"Rare second awakening jumping from a low rank (e.g., E-Rank) to S-Rank."
+게이트,Gate,phenomenon,ko-en,Dimensional rift leading to a dungeon; keep distinct from Portal if both appear.
+던전 브레이크,Dungeon Break,event,ko-en,"Catastrophic failure to clear a Gate before its timer expires, releasing monsters into the city."
+레이드,Raid,activity,ko-en,Organized guild expedition to clear a high-rank Gate or Boss.
+길드장,Guild Master,title (neutral),ko-en,Leader of a Hunter guild; avoid drifting into 'guild president'.
+헌터 협회,Hunters Association,organization,ko-en,Government-backed regulatory body managing Hunter licenses and Gate auctions.
+탑 (등반),The Tower,location,ko-en,Multi-floor trial spire climbed by Players or Climbers; capitalize.
+플레이어,Player,role (neutral),ko-en,Human selected by the Tower or System; distinct from ordinary Hunters if both exist.
+성좌,Constellation,entity,ko-en,Transcendent mythical sponsor watching Players via streams/channels (classic Korean fantasy staple).
+화신,Incarnation,role (neutral),ko-en,Mortal contractor sponsored by a Constellation.
+상태창,Status Window,UI,ko-en,Holographic RPG window summoned mentally by a Player/Hunter.
+특성,Trait,attribute,ko-en,Innate passive characteristic distinct from learnable Skills (스킬).
+칭호,Title,attribute,ko-en,Earned achievement epithet granting passive buffs.
+마력,Mana,energy,ko-en,Standard fantasy rendering; Magic Power if measured on an association crystal.
+마석,Mana Stone,item,ko-en,Harvested monster crystal sold for guild funding; Magic Core is an alternative.
+아티팩트,Artifact,item,ko-en,High-grade magical gear dropped by dungeon bosses.
+회귀,Regression,trope,ko-en,Returning to the past with future memories; 회귀자 = Regressor.
+빙의,Possession / Transmigration,trope,ko-en,Waking up inside another person's or novel character's body.
+SSS급,SSS-Rank,rank,ko-en,Highest anomalous rating; lock hyphenation consistently across E-Rank through SSS-Rank.
+탱커,Tank,combat_role,ko-en,Frontline defender holding monster aggro.
+딜러,Damage Dealer / Striker,combat_role,ko-en,Primary offensive fighter; avoid literal 'dealer' which sounds like cards or drugs.
+힐러,Healer,combat_role,ko-en,Support Hunter specializing in healing and buffs.
+포터 / 짐꾼,Porter,role (neutral),ko-en,Low-rank Hunter carrying raid supplies and mining mana stones.
+보스방,Boss Room,location,ko-en,Final chamber housing the Gate's boss monster.
+히든 피스,Hidden Piece,item/secret,ko-en,"Secret item, class, or event hidden in a dungeon or tutorial; standard Korean webnovel term."
+튜토리얼,Tutorial,phase,ko-en,Initial deadly survival trial before entering the Tower or main scenario.

@@ -1,0 +1,31 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+異世界 (いせかい),Another World / Isekai,setting,ja-en,Render as 'another world' inside character dialogue; Isekai works in meta-narratives and tags.
+転生 (てんせい),Reincarnation,concept,ja-en,Being reborn into a new body/life after death; distinct from Summoning (召喚).
+転移 (てんい),Transportation / Teleportation,concept,ja-en,Crossing into another world in one's original body.
+勇者 (ゆうしゃ),Hero,title (neutral),ja-en,Capitalize as a formal divinely chosen title distinct from ordinary adventurers.
+魔王 (まおう),Demon Lord,title (neutral),ja-en,Standard LN rendering; Demon King is also common—lock one for the whole series.
+聖女 (せいじょ),Saintess,title (female),ja-en,Divinely blessed healer or summoned maiden; Saint works if setting is gender-neutral.
+冒険者ギルド,Adventurers' Guild,organization,ja-en,Keep apostrophe placement consistent across all chapters.
+受付嬢,Guild Receptionist,role (female),ja-en,Counter clerk handling quests and monster materials; Receptionist in short form.
+魔力 (まりょく),Mana,energy,ja-en,Standard fantasy rendering; Magic Power if the story distinguishes Mana Pool vs. Output.
+魔素 (まそ),Magicules,energy,ja-en,Ambient magical particles in the air; also Ambient Mana.
+魔法 (まほう),Magic,system,ja-en,Structured spellcasting; keep distinct from Sorcery (魔術) if the author separates them.
+魔術 (まじゅつ),Magecraft / Sorcery,system,ja-en,Often contrasted with 魔法 as scholarly or artificial magic; lock the distinction early.
+詠唱 (えいしょう),Chant / Incantation,action,ja-en,Spoken formula before casting a spell; 無詠唱 = Chantless Casting.
+無詠唱,Chantless Magic,ability,ja-en,Casting spells silently without reciting incantations.
+スキル,Skill,ability,ja-en,Capitalize named Skills inside brackets or bold text consistently.
+ユニークスキル,Unique Skill,ability,ja-en,One-of-a-kind personal ability; avoid translating as 'weird skill'.
+鑑定 (かんてい),Appraisal,ability,ja-en,Classic isekai inspect skill revealing item or monster stats.
+アイテムボックス,Item Box,ability,ja-en,Spatial inventory skill; keep distinct from Magic Bag (マジックバッグ).
+魔石 (ませき),Magic Stone,item,ja-en,Crystallized mana core harvested from defeated monsters; also Mana Crystal.
+迷宮 (めいきゅう),Labyrinth,location,ja-en,Large multi-floor magical dungeon; keep distinct from ダンジョン (Dungeon) if both appear.
+攻略 (こうりゃく),Conquest / Clearing,action,ja-en,Beating a dungeon or boss; also 'capture' in otome game contexts.
+討伐依頼,Subjugation Quest,quest,ja-en,Guild mission to hunt or exterminate monsters; avoid literal 'punitive expedition request'.
+採取依頼,Gathering Quest,quest,ja-en,Low-rank guild mission to collect herbs or ores.
+護衛依頼,Escort Quest,quest,ja-en,Quest to guard a merchant carriage or VIP.
+パーティー,Party,group,ja-en,Adventuring squad; never confuse with a social celebration in combat chapters.
+前衛 / 後衛,Vanguard / Rearguard,combat_role,ja-en,Frontline melee fighters vs. backline mages and healers.
+回復魔法,Healing Magic,magic,ja-en,Restorative spells; distinct from Recovery Items.
+付与魔法,Enchantment Magic,magic,ja-en,Buffing weapons or allies with magical effects.
+召喚魔法,Summoning Magic,magic,ja-en,"Calling spirits, familiars, or heroes."
+チート,Cheat Ability,trope,ja-en,Overpowered blessing or unfair advantage; use 'overpowered' in serious prose.

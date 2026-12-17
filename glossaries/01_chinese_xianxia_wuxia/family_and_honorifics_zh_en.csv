@@ -1,0 +1,31 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+师父,Master,address (neutral),zh-en,Respectful address to one's personal martial or cultivation teacher; keep distinct from 老师.
+师尊,Shizun,address (neutral),zh-en,Highly reverent master-disciple term; retain Shizun in xianxia/danmei or use Honored Master.
+师兄,Senior Brother,address (male),zh-en,Older male fellow disciple; avoid drifting into 'teacher brother' or 'martial uncle'.
+大师兄,Eldest Senior Brother,address (male),zh-en,First/top male disciple of a master or peak; Head Disciple in formal narration.
+师姐,Senior Sister,address (female),zh-en,Older female fellow disciple.
+师弟,Junior Brother,address (male),zh-en,Younger male fellow disciple.
+师妹,Junior Sister,address (female),zh-en,Younger female fellow disciple.
+师叔,Martial Uncle,address (male),zh-en,Master's younger martial brother; specify Martial Aunt for 师叔母/female when context demands.
+师伯,Senior Martial Uncle,address (male),zh-en,Master's older martial brother.
+师姑,Martial Aunt,address (female),zh-en,Master's martial sister.
+师祖,Grandmaster,address (neutral),zh-en,One's master's master; keep distinct from Sect Founder if different.
+师娘,Master's Wife,address (female),zh-en,Wife of one's master; Lady Master or Shiniang in informal dialogue.
+公子,Young Master,address (male),zh-en,Polite historical/xianxia term for a refined gentleman or noble son.
+姑娘,Miss,address (female),zh-en,Polite historical address for an unmarried young woman; Young Lady in formal speech.
+小姐,Young Miss,address (female),zh-en,Noble or wealthy family's daughter; Miss + surname in modern novels.
+少爷,Young Master,address (male),zh-en,Son of a wealthy or noble household; add number if ranked (Second Young Master).
+夫人,Madam,address (female),zh-en,Married noblewoman or head wife; Lady + surname is a natural alternative.
+老爷,Master,address (male),zh-en,Head of a traditional household as addressed by servants; Lord in noble houses.
+大人,Lord,address (neutral),zh-en,"High honorific for officials, nobles, or powerful beings; use Your Excellency for magistrates."
+陛下,Your Majesty,address (neutral),zh-en,Direct address to an Emperor or Empress; His/Her Majesty in third person.
+殿下,Your Highness,address (neutral),zh-en,Direct address to a Prince or Princess.
+大哥,Big Brother,address (male),zh-en,Eldest brother or sworn brother; Eldest Brother in formal historical settings.
+哥哥,Gege,address (male),zh-en,Use Brother in general fiction or keep Gege in danmei/romance when affectionate tone matters.
+妹妹,Little Sister,address (female),zh-en,Younger sister or affectionate address to a younger girl.
+义父,Adoptive Father,kinship (male),zh-en,Sworn or foster father; Godfather in mob/underworld settings.
+表哥,Older Male Cousin,kinship (male),zh-en,Maternal or paternal aunt's son; in historical romance often shortened to Cousin + name.
+庶女,Concubine-born Daughter,status (female),zh-en,Crucial palace/household intrigue term; keep distinct from 嫡女 (First-wife/Legitimate Daughter).
+嫡女,Legitimate Daughter,status (female),zh-en,Daughter of the principal wife; carries higher inheritance status than 庶女.
+本座,This Sovereign,pronoun (self),zh-en,Arrogant first-person pronoun used by sect leaders or demon lords; adapt to 'I' if English flow requires.
+在下,This Humble One,pronoun (self),zh-en,Polite historical/wuxia first-person self-reference; often rendered naturally as 'I' after setting tone.

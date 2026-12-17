@@ -1,0 +1,31 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+系统,System,entity,zh-en,Capitalize when referring to the sentient interface guiding the protagonist.
+宿主,Host,role (neutral),zh-en,How the System addresses the protagonist; capitalize in system notifications.
+面板,Status Panel,UI,zh-en,Floating RPG window displaying stats and skills; also Status Window.
+属性点,Attribute Points,stat,zh-en,"Allocatable points for Strength, Agility, Spirit, etc."
+技能树,Skill Tree,UI,zh-en,Branching progression diagram for unlockable abilities.
+新手大礼包,Starter Pack,item,zh-en,One-time newcomer gift bundle awarded upon binding a System; also Newbie Gift Pack.
+签到,Check-in,mechanic,zh-en,Daily or location-based sign-in mechanic granting rewards; Sign-in is also standard.
+任务栏,Quest Log,UI,zh-en,Interface tab listing active missions; avoid literal 'task bar'.
+主线任务,Main Quest,quest,zh-en,Core storyline mission required to progress.
+支线任务,Side Quest,quest,zh-en,Optional secondary mission offering extra rewards.
+隐藏任务,Hidden Quest,quest,zh-en,Secret mission triggered by rare conditions.
+好感度,Affection,stat,zh-en,Relationship meter toward an NPC or love interest; Favorability in non-romance contexts.
+黑化值,Darkening Meter,stat,zh-en,Gauge measuring a target's corruption or hostility; also Corruption Value.
+积分,Points,currency,zh-en,System shop currency; specify System Points on first mention.
+商城,System Shop,UI,zh-en,Built-in store where the Host redeems points for items.
+抽奖,Lucky Draw,mechanic,zh-en,Gacha or roulette reward draw; Gacha works in ACG-heavy stories.
+保底,Pity Guarantee,mechanic,zh-en,Guaranteed high-tier drop after a set number of failed draws.
+副本,Instance,location,zh-en,Instanced dungeon or survival scenario; Dungeon in fantasy LitRPG.
+通关,Clear,action,zh-en,"Successfully completing a dungeon, stage, or survival instance."
+存档,Save Point,mechanic,zh-en,Checkpoint or saved state in time-loop or game-system stories.
+读档,Load Save,action,zh-en,Reverting to a previous checkpoint after failure.
+冷却时间,Cooldown,stat,zh-en,Waiting period before a skill can be triggered again; abbreviate CD only inside stat boxes.
+被动技能,Passive Skill,ability,zh-en,Always-active trait requiring no manual activation.
+主动技能,Active Skill,ability,zh-en,Skill triggered intentionally at a mana/stamina cost.
+血条,HP Bar,UI,zh-en,Health gauge; also Health Bar in prose.
+暴击,Critical Hit,combat,zh-en,High-multiplier strike; avoid literal 'violent hit'.
+装备栏,Inventory,UI,zh-en,Equipment slots or item storage; use Equipment Slots if distinct from Backpack (背包).
+世界意识,World Consciousness,entity,zh-en,Overarching will of a fictional world enforcing plot logic; also World Will.
+气运之子,Child of Destiny,role,zh-en,Original protagonist blessed with immense plot armor and luck.
+天道,Heavenly Dao,entity,zh-en,Supreme cosmic law governing fate and cultivation rules.

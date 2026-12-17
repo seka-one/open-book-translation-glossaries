@@ -1,0 +1,29 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+무림,Murim,setting,ko-en,Keep loanword Murim in Korean martial arts fiction (equivalent to Chinese Jianghu).
+무림맹,Murim Alliance,organization,ko-en,Coalition of orthodox martial sects.
+정파,Orthodox Faction,faction,ko-en,Righteous martial sects following traditional codes; Righteous Faction also works.
+사파,Unorthodox Faction,faction,ko-en,Morally gray or ruthless sects distinct from the Demonic Cult; avoid confusing with 마교.
+마교,Demonic Cult,faction,ko-en,Heavenly Demon Divine Cult faction; keep clearly distinct from Unorthodox (사파).
+천마,Heavenly Demon,title (male),ko-en,Supreme leader of the Demonic Cult—iconic Korean Murim figure.
+문파,Sect,organization,ko-en,Martial arts school or sect; lock distinct from Clan (세가).
+세가,Noble Martial Clan,organization,ko-en,"Hereditary martial family (e.g., Namgung Clan, Tang Clan); shorten to Clan after first mention."
+장문인,Sect Leader,title (neutral),ko-en,Head of a Murim sect.
+가주,Clan Head,title (neutral),ko-en,Patriarch or matriarch of a hereditary martial clan; avoid mixing with Sect Leader.
+소교주,Young Cult Leader,title (male),ko-en,Heir to the Demonic Cult; Young Lord in informal dialogue.
+내공,Internal Energy,energy,ko-en,Cultivated martial Qi stored in the Dantian; Inner Qi is an alternative.
+단전,Dantian,anatomy,ko-en,Energy center in the lower abdomen where Internal Energy gathers.
+경공,Lightness Skill,technique,ko-en,High-speed movement and aerial stepping martial arts; Footwork in casual combat.
+검기,Sword Qi,technique,ko-en,Projected blade aura extending beyond the physical sword.
+검강,Enhanced Sword Qi,technique,ko-en,Solidified peak-tier Sword Qi far denser than ordinary Sword Qi; also Aura Blade.
+절정,Peak Realm,realm,ko-en,Standard Korean Murim mastery tier below Transcendent.
+초절정,Transcendent Realm,realm,ko-en,Mastery tier above Peak Realm; lock consistent realm progression chart.
+화경,Harmony Realm,realm,ko-en,Near-mythical Murim mastery (also Profound/Transformation Realm—pick one per novel).
+현경,Profound Realm,realm,ko-en,Realm above Harmony where a martial artist transcends mortal limits.
+생사경,Life-and-Death Realm,realm,ko-en,Ultimate pinnacle Murim realm transcending mortality.
+주화입마,Qi Deviation,condition,ko-en,Fatal meridian backlash during cultivation; standard translation matching Chinese 走火入魔.
+영약,Elixir,item,ko-en,Rare medicinal herb or pill that permanently boosts Internal Energy.
+사부,Master,address (neutral),ko-en,Personal martial arts teacher; distinct from generic Teacher (선생).
+사형,Senior Brother,address (male),ko-en,Older male fellow disciple of the same master.
+사제,Junior Brother,address (male),ko-en,Younger male fellow disciple.
+사매,Junior Sister,address (female),ko-en,Younger female fellow disciple.
+비무,Martial Duel,event,ko-en,Formal sparring match or tournament bout in Murim.

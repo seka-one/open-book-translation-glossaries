@@ -1,0 +1,21 @@
+source_term,preferred_translation,gender_or_type,language_pair,notes
+Step 01: DRM Verification,Confirm the EPUB/PDF is DRM-free before uploading,checklist,multi,DRM-encrypted files (ADEPT/Kindle KFX) cannot be parsed by any translator without lawful DRM-free copy.
+Step 02: File Size Check,"Check file size limit (e.g., <= 50 MB on SEKA)",checklist,multi,Huge image-heavy PDFs/EPUBs may exceed limits; compress redundant cover scans if needed.
+Step 03: Reflowable EPUB over PDF,Always prefer EPUB over PDF when both exist,checklist,multi,EPUB preserves clean XHTML chapters and footnotes; fixed-layout PDFs risk header/footer text breaks.
+Step 04: Scanned PDF OCR Check,Test if PDF text is selectable before translating,checklist,multi,"If you cannot highlight text in the PDF, run OCR first—image-only scans produce blank translations."
+Step 05: Encoding Hygiene (TXT),Convert legacy GBK/Shift-JIS/EUC-KR TXT files to UTF-8,checklist,multi,Prevents garbled mojibake characters when importing raw CJK webnovel TXT files.
+Step 06: Chapter Split Sanity,Verify clean chapter boundaries in TOC/headings,checklist,multi,Single 500-page merged XHTML files slow down progress tracking and section-by-section reading.
+Step 07: Extract Top 20 Cast Names,"List main characters, gender, and spelling upfront",checklist,multi,Locking just the top 15–25 recurring names prevents 80% of long-book translation drift.
+Step 08: Lock World-Building Terms,"Add magic systems, ranks, cities, and factions to CSV",checklist,multi,Import a base genre CSV from this repo and append 10 book-specific terms.
+Step 09: Choose Honorific Policy,Decide Keep vs. Localize before Chapter 1,checklist,multi,Mixing '-san' in Chapter 1 and 'Mr.' in Chapter 12 jars readers.
+Step 10: Pick Target Variant,"Lock US vs. UK English, LatAm vs. Spain Spanish, etc.",checklist,multi,Keeps spelling (color/colour) and pronouns (tú/vos) unified across 300+ pages.
+Step 11: Strip Running Headers (PDF),Remove repeated page numbers and book titles in headers,checklist,multi,Otherwise running headers get injected mid-sentence across page breaks.
+Step 12: Footnotes & Endnotes Audit,Verify superscript links remain intact,checklist,multi,"Important for academic, history, and classic literature EPUBs."
+Step 13: Italics & Emphasis Check,Check that <em> / <i> tags survive sample translation,checklist,multi,Inner thoughts and flashbacks rely heavily on italics in fiction.
+Step 14: Inspect Section 1 First,Translate Section 1 / Chapter 1 before committing whole book,checklist,multi,Use Read as You Translate (or a 1-chapter test) to catch glossary gaps early.
+Step 15: Refine Glossary After Ch. 1,Add newly introduced names and fix any tone mismatch,checklist,multi,A 3-minute glossary tweak after Chapter 1 pays off across the next 200 chapters.
+Step 16: Preserve Cover & Metadata,"Check title, author, and language tag (<dc:language>)",checklist,multi,Updating <dc:language> ensures Kindle/Kobo/KOReader load the right target dictionary.
+Step 17: Inspect Tables & Stat Boxes,Check LitRPG status boxes or non-fiction tables in sample,checklist,multi,Nested HTML tables can wrap awkwardly on narrow e-ink screens if text expands.
+Step 18: Bilingual vs. Monolingual Mode,Decide side-by-side bilingual vs. clean translated output,checklist,multi,Bilingual is ideal for language study; clean target-only is faster for leisure reading.
+Step 19: E-Reader Compatibility Test,Test exported EPUB in Calibre/Thorium/Kobo/ReadEra,checklist,multi,"Confirms fonts render CJK, Devanagari, or Amharic Ge'ez glyphs cleanly on your device."
+Step 20: Back Up Glossary CSV,Save your book-specific CSV for Sequel Vol. 2+,checklist,multi,Reusing your locked Volume 1 glossary keeps an entire 10-book series 100% consistent.
