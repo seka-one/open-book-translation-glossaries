@@ -5,16 +5,19 @@
 ![Entries](https://img.shields.io/badge/Curated_Entries-797_Terms_%26_Rules-brightgreen.svg)
 ![Format](https://img.shields.io/badge/Format-UTF--8_CSV-orange.svg)
 
-**Open Book Translation Glossaries** is a free, public-domain (**CC0 1.0**) collection of **30 structured UTF-8 CSV glossaries (797 curated terms, honorifics, false-friend rules, and consistency checklists)** built to eliminate character-name drift, pronoun flipping, and robotic literal dialogue when translating full-length **EPUB, PDF, and TXT** books with AI or LLMs.
+**Open Book Translation Glossaries** contains 30 CC0 CSVs with 797 terms, usage notes, rules and checks for EPUB, PDF and TXT translation. Choose a language pair, add the names from your book and map the first two columns to the fields in your tool.
 
-Whether you translate books using **Calibre Ebook Translator**, **ChatGPT / Claude / Gemini API prompts**, **Python scripts**, **Immersive Translate**, or **[SEKA](https://seka.one)**, every CSV in this repository is tool-agnostic, clean RFC 4180 UTF-8, and ready to drop straight into your translation workflow.
+## Try the two-chapter EPUB
 
-> **Why glossaries matter for long-form books:** Standard machine translation and stateless LLM prompts frequently rename a character 3–4 times over 300 chapters, flip CJK omitted-subject pronouns mid-scene, or mistranslate domain staples (e.g., turning Chinese *Nascent Soul* `元婴` into *"origin baby"*, or English *actually* into French *actuellement*). Locking a 25-row base glossary + your book's top 20 character names eliminates the vast majority of cross-chapter drift.
+[The Second Bell and its English–Chinese reference sheet](samples/README.md) let you check whether a boat called *the Lantern* stays distinct from *a lantern*. Follow five names across 27 occurrences. Check four ordinary nouns, jump to the second chapter and follow a footnote back to the story.
+
+In one [SEKA](https://seka.one) web run all 27 names matched, but the contents and chapter headings differed. The sample includes the settings, exact counts and the heading mismatch so you can repeat the test with your own workflow.
 
 ---
 
 ## Table of Contents
 
+- [Try the two-chapter EPUB](#try-the-two-chapter-epub)
 - [All 30 Free CSV Glossaries (797 Curated Entries)](#all-30-free-csv-glossaries-797-curated-entries)
   - [01 · Chinese Xianxia, Wuxia, Danmei & LitRPG (6 CSVs · 178 rows)](#01--chinese-xianxia-wuxia-danmei--litrpg-zh--en)
   - [02 · Japanese Light Novels, Isekai & Historical (6 CSVs · 170 rows)](#02--japanese-light-novels-isekai--historical-ja--en)
@@ -116,7 +119,7 @@ source_term,preferred_translation,gender_or_type,language_pair,notes
 - **SEKA ([seka.one](https://seka.one) · Web / Android / iOS):**
   1. Upload your DRM-free **EPUB, PDF, or TXT** file (up to **50 MB**) and select from **25+ languages**.
   2. Open **Glossary**, paste or add your locked character names and CSV terms, and select **Fluent Natural** (or your preferred literary style).
-  3. Enable **Read as You Translate** to inspect Section 1 first—with upfront Credit pricing and no whole-book paywall—before continuing the rest of the book.
+  3. When **Read as You Translate** is available, inspect the first section before deciding whether to continue. You can also choose full-book translation.
 
 ### Step 3 — Audit Section 1, Update the Glossary Once, Then Scale Across the Whole Series
 Review Chapter 1 using [epub_pretranslation_checklist.csv](glossaries/05_style_and_consistency_checklists/epub_pretranslation_checklist.csv), add any newly introduced side characters or recurring terms to your CSV, and reuse that exact locked CSV for every subsequent volume in the series.
@@ -137,7 +140,7 @@ Review Chapter 1 using [epub_pretranslation_checklist.csv](glossaries/05_style_a
 | **[SEKA](https://seka.one)** | Full-book AI translator + reader with **Locked Glossaries**, **Fluent Natural** style, **Read as You Translate**, and **SEKA Hub** community notes | **EPUB, PDF, TXT up to 50 MB** across **25+ languages** (incl. EN, FR, HI, ID, AM, JA, KO, ZH, ES) | Native **Locked Glossaries** + customizable translation styles + Collab Projects | **Web**, **Android** (`com.nova.seka`), **iOS / iPadOS** (`id6768500425`) | Pay-as-you-go Credits (exact cost shown upfront; start with Section 1; free community Reading Notes in Hub) | Long-novel & non-fiction readers across 25+ languages who want consistent names, mobile sync, and section-by-section testing without upfront whole-book paywalls |
 
 ### Quick Selection Guide
-- **Want 100% local desktop management with your own API keys?** Use **Calibre + Ebook Translator Plugin**.
+- **Manage books on your desktop and choose your own translation provider?** Use **Calibre + Ebook Translator Plugin**.
 - **Want side-by-side bilingual browsing for websites, videos, and short PDFs?** Use **Immersive Translate**.
 - **Only reading CJK raw webnovel sites in English?** Look at **OpenNovel**.
 - **Translating your own commercial manuscript for publishing?** Evaluate **TranslateABook** or **BookTranslator.ai** (or test foreign-market chapters first on **SEKA**).
@@ -154,7 +157,7 @@ source_term,preferred_translation,gender_or_type,language_pair,notes
 筑基期,Foundation Establishment,realm,zh-en,Second major realm; keep capitalized and avoid literal 'building a base'.
 ```
 
-Verify the entire repository locally with Python 3 (zero external dependencies):
+Count the glossary rows locally with Python 3 (zero external dependencies):
 
 ```bash
 python -c "
